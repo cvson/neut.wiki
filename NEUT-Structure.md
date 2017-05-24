@@ -1,4 +1,4 @@
-###NEUT code structure in src/
+### NEUT code structure in src/
 * /crsdat XS tables (splines) for CCQE, CC1pi, 2p-2h, Nieves npnh,... 
 * /gcalor GEANT-CALOR Interface (Nucleon-meson transport code) 
 * /kamflux Kamioka flux
