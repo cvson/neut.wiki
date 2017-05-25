@@ -1,11 +1,12 @@
 ### List of basic plots
 ### Common card for testing
-  * use fix energy
-  * use flux
-### Two level of plots
+  * use fix energy: 600 MeV for off-axis, 1000 MeV for on-axis
+  * use flux at kamioka, on-axis Near Detector, off-axis Near Detector
+  * target: H20, CH
+### Three level of plots
   * compare btw/ different version
-  * compare w/ data 
-  * compare w/ different generator
+  * compare w/ data
+  * compare w/ data and w/ different generator
 
 ### level of interactions
 #### CCQE
@@ -17,3 +18,8 @@
 * different model
 #### Single pion production
 * Rein-segnal vs GS 
+
+#### DIS
+#### Pion coherent
+* CC: RS vs BS
+* NC:
