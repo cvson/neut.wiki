@@ -12,6 +12,8 @@
 * Fermi gas model vs. Spectral function  (NEUT-MDLQE 402 vs 0.2) --> Van-san
 #### MEC
 * different version
+  * ~~use spectral function (NEUT-MDLQE 402)~~
+  * use fermigas (NEUT-MDLQE 02)
 * different model
 #### Single pion production
 * Rein-segnal vs GS 
