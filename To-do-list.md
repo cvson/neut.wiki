@@ -4,9 +4,9 @@
   * use flux at kamioka, on-axis Near Detector, off-axis Near Detector
   * target: H20, CH
 ### Three level of plots
-  * compare btw/ different version
-  * compare w/ data
-  * compare w/ data and w/ different generator
+  * compare btw/ different version --> highest priority
+  * compare w/ data --> later
+  * compare w/ data and w/ different generator --> later
 
 ### level of interactions
 #### CCQE
