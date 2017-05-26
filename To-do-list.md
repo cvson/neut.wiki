@@ -17,7 +17,7 @@
   * use fermigas (NEUT-MDLQE 02)
 * different model
 #### Single pion production
-* Rein-segnal vs GS 
+* ~~Rein-segnal vs GS~~  NEUT-IFF (0 --> 2), also change MASPI, BGSCL, CA5 
 
 #### DIS
 #### Pion coherent
