@@ -11,7 +11,7 @@
 ### level of interactions
 #### CCQE
 * Fermi gas model vs. Spectral function  (NEUT-MDLQE 402 vs 0.2), check MEC as well --> Van-san
-* check RPA vs. no RPA (NEUT-MDLQE 1402 vs 402), check MEC as well --> Van-san
+* check RPA vs. no RPA (NEUT-MDLQE 1002 vs 02), check MEC as well --> Van-san
 #### MEC
 * different version
   * ~~use spectral function (NEUT-MDLQE 402)~~
