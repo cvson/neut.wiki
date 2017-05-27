@@ -23,4 +23,6 @@
 #### DIS
 #### Pion coherent
 * CC: RS vs BS
+  * ~~for on-axis detector w/ v540~~, with v5.1.4.2
+  * for off-axis detector
 * NC:
