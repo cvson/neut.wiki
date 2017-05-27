@@ -1,1 +1,8 @@
-Welcome to the neut wiki!
+### [To-do list](https://github.com/cvson/neut/wiki/To-do-list)
+
+### detector convention in flux
+* 1 - 2km detector
+* 2 - Proton Module 
+* 3 - INGRID horizontal module
+* 4 - INGRID vertical module
+* 5 - ND280 cargo
