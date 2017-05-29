@@ -24,7 +24,7 @@
 #### Pion coherent
 * CC: RS vs BS
   * ~~for on-axis detector w/ v540~~, with v5.1.4.2
-  * BS is only available from neut.5.3.2
+  * BS is only available from neut 5.3.6
   * Check if RS is same for all version? 
   * for off-axis detector
 * NC:
