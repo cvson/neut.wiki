@@ -22,6 +22,8 @@
 
 #### DIS
 #### Pion coherent
+* NEUT-COHEPI, can be 0 for RS and 2 for BS (from NEUT 5.3.6)
+  * depend on fermigas or spectral function model?
 * CC: RS vs BS
   * ~~for on-axis detector w/ v540~~, with v5.1.4.2
   * BS is only available from neut 5.3.6
