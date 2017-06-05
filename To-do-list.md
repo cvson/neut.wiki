@@ -18,7 +18,10 @@
   * use fermigas (NEUT-MDLQE 02)
 * different model
 #### Single pion production
+* ~~GS comparison between NEUT version~~
 * ~~Rein-segnal vs GS~~  NEUT-IFF (0 --> 2), also change MASPI, BGSCL, CA5 
+* effect of piless delta decay 
+* check for Super-K flux, ND280 flux and INGRID flux
 
 #### DIS
 #### Pion coherent
