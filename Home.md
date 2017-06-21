@@ -5,7 +5,7 @@
 ### Workshare
 * [CC0pi](https://github.com/cvson/neut/wiki/CC0pi) by Van-san
 * [CC1pi](https://github.com/cvson/neut/wiki/CC1pi) (including CC coherent)
-* [DIS](https://github.com/cvson/neut/wiki/DIS): TBA
+* [DIS](https://github.com/cvson/neut/wiki/DIS): Christopher for help
 * [NC](https://github.com/cvson/neut/wiki/NC): TBA 
 
 ### detector convention in flux
