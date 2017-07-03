@@ -17,3 +17,4 @@
 
 ### Talks:
 * [Hayato-NuINT17](https://meetings.triumf.ca/indico/event/6/session/17/contribution/115/material/slides/0.pdf)
+* [Nu generator-NuINT17](https://meetings.triumf.ca/indico/event/6/session/17/contribution/115/material/slides/0.pdf)
