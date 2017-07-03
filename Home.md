@@ -14,3 +14,6 @@
 * 3 - INGRID horizontal module
 * 4 - INGRID vertical module
 * 5 - ND280 cargo
+
+### Talks:
+* [Hayato-NuINT17](https://meetings.triumf.ca/indico/event/6/session/17/contribution/115/material/slides/0.pdf)
