@@ -2,27 +2,27 @@
 * Fix 1pi peak in low momentum forward region peak from NEUT 5.3.5
   * observed change in CC1pi between NEUT 5.3.2 for both RS and BS
 
-    C  Single Pion Production Model (IFF)
-    C  0: Rein-Seghal Model
-    C     Dependent on MASPI, BGSCL, NRTYPE
-    C  1: Graczyk and Sobczyk (default)
-    C     Dependent on MASPI, BGSCL, CA5
-    C  Must generate single pion total xsec for given
-    C    MASPI, BGSCL, CA5, NRTYPE
+     C  Single Pion Production Model (IFF)
+     C  0: Rein-Seghal Model
+     C     Dependent on MASPI, BGSCL, NRTYPE
+     C  1: Graczyk and Sobczyk (default)
+     C     Dependent on MASPI, BGSCL, CA5
+     C  Must generate single pion total xsec for given
+     C    MASPI, BGSCL, CA5, NRTYPE
+     
+      NEUT-IFF 0
+      
+      C  CC1pi Axial Mass
+      CNEUT-MASPI 0.95
+      NEUT-MASPI 1.21
+      C  Nonresonant background scaling
+       CNEUT-BGSCL 1.3
+       NEUT-BGSCL 1.0
 
-    NEUT-IFF 0
-
-    C  CC1pi Axial Mass
-    CNEUT-MASPI 0.95
-    NEUT-MASPI 1.21
-    C  Nonresonant background scaling
-    CNEUT-BGSCL 1.3
-    NEUT-BGSCL 1.0
-
-    C  Rein-Seghal NRTYPE
-    C  0: Electroproduction
-    C  1: Neutrino-Production (default)
-    NEUT-NRTYPE 1
+      C  Rein-Seghal NRTYPE
+      C  0: Electroproduction
+      C  1: Neutrino-Production (default)
+      NEUT-NRTYPE 1
 
     C  Graczyk and Sobczyk CA5(0) Parameter
     CNEUT-CA5 1.01
