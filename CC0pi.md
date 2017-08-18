@@ -1,5 +1,5 @@
 ## Including CCQE, MEC. Sometime it called 1p1h, 2p2h
-> C NEUT-MDLQE
+    C NEUT-MDLQE
 C
 C   CC Quasi-elastic / NC elastic model selection
 C        ( Not all the combinations are supported )
@@ -36,4 +36,3 @@ C
 
 NEUT-MDLQE 2002
 NEUT-MAQE 1.05
-<
