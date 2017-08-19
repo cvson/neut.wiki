@@ -1,9 +1,19 @@
 ## Including CCQE, MEC. Sometime it called 1p1h, 2p2h
+Card file in https://github.com/cvson/neut/tree/master/cards/common
+Standard alone script in https://github.com/cvson/neut/tree/master/scripts/standalone
+* CCQE make_histos_standalone_neut540_ccqe.cc
+* CC0pi (include CCQE + 2p2h or MEC) make_histos_standalone_neut540_cc0pi.cc
 
 ## CCQE
-* neut_5.4.0_600MeV_C_CCQE.card
-* neut_5.4.0_600MeV_C_CCQE_MDLQE402.card
-* neut_5.4.0_600MeV_C_CCQE_MDLQE02.card
+### for fixed 600MeV neutrino 
+* neut_5.4.0_600MeV_C_CCQE.card : with Nieve 1p1h model
+* neut_5.4.0_600MeV_C_CCQE_MDLQE402.card : spectral function
+* neut_5.4.0_600MeV_C_CCQE_MDLQE02.card : fermi gas
+
+### for T2K off-axis 
+*neut_5.4.0_nd5_C_CCQE.card : with Niew 1p1h model
+*neut_5.4.0_nd5_C_CCQE_MDLQE402.card : spectral function
+* neut_5.4.0_nd5_C_CCQE_MDLQE402.card : fermi gas
 
 ## CC0pi
 * neut_5.4.0_600MeV_C_CC0pi.card
