@@ -1,6 +1,8 @@
 ## CCCoherence
-Two model, RS and BG
-
+* Two model, RS and BG
+* Check if cross section depends on nuclear model?
+* check if RS changing between different version?
+ 
 ## Code to change
 
         NEUT-COHEPI
