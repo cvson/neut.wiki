@@ -1,8 +1,9 @@
 ## Including CCQE, MEC. Sometime it called 1p1h, 2p2h
-Card file in https://github.com/cvson/neut/tree/master/cards/common 
-Standard alone script in https://github.com/cvson/neut/tree/master/scripts/standalone
-* CCQE make_histos_standalone_neut540_ccqe.cc
-* CC0pi (include CCQE + 2p2h or MEC) make_histos_standalone_neut540_cc0pi.cc
+* Card file in https://github.com/cvson/neut/tree/master/cards/common 
+* Standard alone script in https://github.com/cvson/neut/tree/master/scripts/standalone
+*   CCQE make_histos_standalone_neut540_ccqe.cc
+*   CC0pi (include CCQE + 2p2h or MEC) make_histos_standalone_neut540_cc0pi.cc
+
 
 ## CCQE
 ### for fixed 600MeV neutrino 
