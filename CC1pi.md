@@ -1,3 +1,7 @@
+## for technical note
+* remember to use svn update, before modify or commit anything
+* text to write in physics_cc1pi.tex
+
 ### Everything with CC1pi
 * new kinematics like W2?
 * compare GS and RS
