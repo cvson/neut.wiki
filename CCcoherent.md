@@ -1,3 +1,7 @@
+## for technical note
+* remember to use svn update, before modify or commit anything
+* text to write in physics_coh.tex
+
 ## CCCoherence
 * Two model, RS and BG
 * Check if cross section depends on nuclear model?
