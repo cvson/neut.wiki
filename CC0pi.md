@@ -50,9 +50,12 @@
     NEUT-MAQE 1.05
 
 ## MEC & particle ID
-* To check nucleon        
+* To check nucleon   
+     
       if (( ip != 2212 ) && ( ip != 2112 ) && ( ip != 3122 ) &&
 	  ( ip != 2224 ) && ( ip != 2114 ) && ( ip != 1114 )){
 	cout << "IP is not nucleon " << ip << endl;
 	return -1;
         }
+
+* For MEC, Mode =2
