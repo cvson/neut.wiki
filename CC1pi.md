@@ -1,4 +1,5 @@
 ### Everything with CC1pi
+* new kinematics like W2?
 * compare GS and RS
 * piless delta decay with GS 20%
 * Fix 1pi peak in low momentum forward region peak from NEUT 5.3.5
