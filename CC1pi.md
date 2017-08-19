@@ -29,6 +29,12 @@
     C  Graczyk and Sobczyk CA5(0) Parameter
     CNEUT-CA5 1.01
 
+    C Resonant Pion-less Delta Decay (20% Default)
+    C   IPILESSDCY: 1: on (default), 0: off
+    C   RPILESSDCY: Fraction of 1pi events (0.2 default)
+    C 
+    NEUT-IPILESSDCY 1
+    NEUT-RPILESSDCY 0.2
 
 ### Recent talks
 * [Theory-NuINT17](https://meetings.triumf.ca/indico/event/6/session/13/contribution/107/material/slides/0.pdf)
