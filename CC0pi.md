@@ -1,4 +1,5 @@
 ## Including CCQE, MEC. Sometime it called 1p1h, 2p2h
+* for NEUT 5.4.0 install https://www.dropbox.com/s/sz14rsviwq7w2c4/howto_install_neut_5.4.0_new.txt?dl=0 
 * Card file in https://github.com/cvson/neut/tree/master/cards/common 
 * Standard alone script in https://github.com/cvson/neut/tree/master/scripts/standalone
   *   CCQE make_histos_standalone_neut540_ccqe.cc
