@@ -3,7 +3,7 @@ Using ``PartInfo" to retrive information
 * lepton: index = 3 if mec and =2 if others
 * incoming nucleon 1: index = 1, except mode = 16 and 36
 
-
+### check if neutrino beam or not
      ip = (nvect->PartInfo(0))->fPID;
      if (( ip != 12 ) && ( ip != 14 ) && ( ip != 16 )){
      cout << "IP is not neutrino.. " << ip << endl;
