@@ -8,7 +8,13 @@
   *   CCQE make_histos_standalone_neut540_ccqe.cc
   *   CC0pi (include CCQE + 2p2h or MEC) make_histos_standalone_neut540_cc0pi.cc
 * Run script like root -b -q 'script.cc("input.root","output.root")'
-
+## To-do list:
+* Check if the below cards work for neut 5.3.6
+  *   neut_5.4.0_600MeV_C_CCQE_MDLQE402.card : spectral function
+  *   neut_5.4.0_600MeV_C_CCQE_MDLQE02.card : fermi gas
+* Fraction of 2p2h in total CC0pi
+* Only one model for MEC?
+* Data-MC comparison? --> later
 
 ## CCQE
 ### for fixed 600MeV neutrino 
