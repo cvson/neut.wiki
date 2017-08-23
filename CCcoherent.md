@@ -3,8 +3,9 @@
 * text to write in physics_coh.tex
 
 ## CCCoherence
-* Two model, RS and BG
-* Check if cross section depends on nuclear model?
+* ~~Two model, RS and BG with on-axis (nd2) and off-axis (nd5) with neut 5.4.0~~
+* ~~Check if cross section depends on nuclear model?~~
+  *  No problem, expected
 * check if RS changing between different version?
  
 ## Code to change
