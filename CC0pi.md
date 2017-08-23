@@ -13,7 +13,13 @@
   *   neut_5.4.0_600MeV_C_CCQE_MDLQE402.card : spectral function
   *   neut_5.4.0_600MeV_C_CCQE_MDLQE02.card : fermi gas
 * Fraction of 2p2h in total CC0pi
-* Only one model for MEC?
+* Only one model for MEC? check two options, with table or Tensor NEUT-MDL2P2H
+````
+CNEUT-MDL2P2H
+C        2p2h implementation
+C		1 : Table
+C		2 : Hadronic tensor
+````
 * Data-MC comparison? --> later
 
 ## CCQE
