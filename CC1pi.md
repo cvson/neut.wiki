@@ -3,7 +3,8 @@
 * text to write in physics_cc1pi.tex
 
 ### Everything with CC1pi
-* new kinematics like W2?
+* fraction of resonance is having more than 1pi
+* ~~new kinematics like W2?~~
 * **compare GS and RS** --> need to redo basicplotso
 * **piless delta decay with GS 20%** --> need to redo basicplotso
 * Fix 1pi peak in low momentum forward region peak from NEUT 5.3.5
