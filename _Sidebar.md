@@ -1,5 +1,5 @@
 ### [To-do list](https://github.com/cvson/neut/wiki/To-do-list)
-### [Technote](https://www.sharelatex.com/project/58b66bf5ff36ab77106704af)
+### [Technote](https://github.com/cvson/neut/wiki/Technical-note)
 ### [Common cards](https://github.com/cvson/neut/wiki/Common-cards)
 ### Physics
 * [CC0pi](https://github.com/cvson/neut/wiki/CC0pi) 
