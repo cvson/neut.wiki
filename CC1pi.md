@@ -4,8 +4,8 @@
 
 ### Everything with CC1pi
 * new kinematics like W2?
-* compare GS and RS
-* piless delta decay with GS 20%
+* **compare GS and RS** --> need to redo basicplotso
+* **piless delta decay with GS 20%** --> need to redo basicplotso
 * Fix 1pi peak in low momentum forward region peak from NEUT 5.3.5
   * observed change in CC1pi between NEUT 5.3.2 for both RS and BS
 ### Parameters to change
