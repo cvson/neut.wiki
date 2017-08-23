@@ -1,6 +1,6 @@
 ### [To-do list](https://github.com/cvson/neut/wiki/To-do-list)
 
-### [Tech Note](https://www.sharelatex.com/project/58b66bf5ff36ab77106704af)
+### [Tech Note](https://github.com/cvson/neut/wiki/Technical-note)
 
 ### Workshare
 * [CC0pi](https://github.com/cvson/neut/wiki/CC0pi) by Van-san
