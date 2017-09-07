@@ -15,6 +15,7 @@
 * Fraction of 2p2h in total CC0pi
 * **p-theta phase space?** backward muon?
 * **No. of Protons and its total energy**
+  *  This depends on FSI as well
 * Only one model for MEC? check two options, with table or Tensor NEUT-MDL2P2H
 ````
 CNEUT-MDL2P2H
