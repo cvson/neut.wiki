@@ -7,8 +7,13 @@
 * Standard alone script in https://github.com/cvson/neut/tree/master/scripts/standalone
   *   CCQE make_histos_standalone_neut540_ccqe.cc
   *   CC0pi (include CCQE + 2p2h or MEC) make_histos_standalone_neut540_cc0pi.cc
+* Feature to check
+  *   Lepton/proton kinematics (scattering angle, momentum)
+  *   Transfer momentum, q2
+  
 * Run script like root -b -q 'script.cc("input.root","output.root")'
 ## To-do list:
+* check Paul blocking effect, NEUT-PAUL 1 option (it means off)
 * Check if the below cards work for neut 5.3.6
   *   neut_5.4.0_600MeV_C_CCQE_MDLQE402.card : spectral function
   *   neut_5.4.0_600MeV_C_CCQE_MDLQE02.card : fermi gas
