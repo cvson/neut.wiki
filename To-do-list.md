@@ -1,4 +1,7 @@
 ### List of basic plots
+* 1D: energy, lepton momentum, lepton angle, 1st proton momentum/ angle; (2nd proton momentum/angle), Q^2; lepton-proton opening angle, coplanarity
+* 2D: momentum vs. angle for muon;  Q0 vs. Q3
+* check energy conservation? momentum conservation?
 ### Common card for testing
   * use fix energy: 600 MeV for off-axis, 1000 MeV for on-axis
   * use flux at kamioka, on-axis Near Detector, off-axis Near Detector
